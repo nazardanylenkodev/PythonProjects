@@ -75,7 +75,66 @@
 
 # def sample():
 #     a, b, c = 1,2,3
+#     print("local", a,b,c)a, b, c = 10, 20, 30
+
+# def sample():
+#     a, b, c = 1,2,3
 #     print("local", a,b,c)
 
 # sample()
 # print("global", a,b,c)
+
+# sample()
+# print("global", a,b,c)
+
+
+
+
+
+# import time
+
+# def wraper(fn):
+#     print("starting...")
+#     time.sleep(1)
+#     fn()
+#     time.sleep(1)
+#     print("Stopping...")
+#     time.sleep(1)
+
+
+# def some_process():
+#     print("processing")
+
+# wraper(some_process)
+
+
+
+
+
+# import helpers
+
+# print(helpers.double(100))
+# print(helpers.PI)
+
+# from helpers import PI, double
+
+# print(PI)
+# print(double(100))
+
+x = [(4,5), (9,0), (8,3), (4,8), (9,3)]
+
+courses = ["Math", "Physics", "geo", "art"]
+
+# def sorter(val):
+#     return val[-1]
+# x.sort(key=sorter)
+# print(x)
+
+def sorter (courses):
+    return courses.lower()
+
+courses.sort(key=sorter)
+print(courses)
+
+courses.sort(key=lambda courses: courses.lower)
+print(courses)
